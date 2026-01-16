@@ -1,0 +1,6 @@
+streamlit
+pandas==2.3.3
+python-dotenv
+pytest
+sqlalchemy
+psycopg2-binary
